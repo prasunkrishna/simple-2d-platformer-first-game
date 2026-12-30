@@ -1,4 +1,4 @@
-# First Game (Princess saves the world)
+# Simple 2D Platformer: First Game
 
 A 2D platformer built in **Godot 4.4** using GDScript.
 
